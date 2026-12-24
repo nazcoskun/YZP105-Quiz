@@ -35,7 +35,7 @@ Bu çalışma, bir üniversitede kullanılan yapay zekâ destekli spam e-posta t
 
 ## Hazırlayan
 
-Ad Soyad: [Adınızı yazınız]
+Ad Soyad: [Nazlı Coşkun]
 
 Ders: YZP105
 
